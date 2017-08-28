@@ -1,5 +1,5 @@
-The logo should either be for La Calla or 3MW.
-## If La Calla
+The logo should either be for La Calle or 3MW.
+## If La Calle
 ### font: Roboto   weight: 400
 
 
